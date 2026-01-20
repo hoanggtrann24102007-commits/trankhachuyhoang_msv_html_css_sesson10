@@ -1,0 +1,132 @@
+
+        * {
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            margin: 0;
+            background: #111;
+        }
+
+        /* HEADER */
+        header {
+            background: #1c1c1c;
+            color: #fff;
+            padding: 20px 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 18px;
+        }
+
+        nav a {
+            color: #ccc;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #fff;
+        }
+
+        /* MAIN */
+        main {
+            background: #faf7f2;
+            padding: 60px 0;
+        }
+
+        .container {
+            width: 60%;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 40px;
+        }
+
+        /* BÀI VIẾT NỔI BẬT */
+        .featured {
+            text-align: center;
+        }
+
+        .featured h2 {
+            margin-bottom: 20px;
+        }
+
+        .featured-card {
+            background: #fff;
+            width: 360px;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        .featured-card img {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+
+        .featured-card h3 {
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+
+        .featured-card p {
+            font-size: 14px;
+            color: #555;
+        }
+
+        /* DANH SÁCH BÀI VIẾT */
+        .posts {
+            width: 100%;
+        }
+
+        .posts h3 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .post-list {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .post {
+            background: #fff;
+            padding: 15px 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+
+        .post h4 {
+            font-size: 15px;
+            margin-bottom: 5px;
+        }
+
+        .post p {
+            font-size: 13px;
+            color: #666;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #aaa;
+            font-size: 13px;
+            background: #1c1c1c;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 900px) {
+            .container {
+                width: 85%;
+            }
+        }

@@ -1,0 +1,48 @@
+  body {
+            background: #111;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Khung menu */
+        .menu {
+            background: #fff;
+            width: 70%;
+            margin: 60px auto;
+            padding: 30px;
+
+            display: flex;
+            flex-wrap: wrap;                /* TỰ ĐỘNG XUỐNG DÒNG */
+            gap: 20px;
+        }
+
+        /* Mỗi món ăn */
+        .item {
+            flex: 1 1 calc(33.333% - 20px); /* 3 món / 1 hàng */
+            text-align: center;
+        }
+
+        .item img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .item p {
+            margin-top: 10px;
+            font-size: 14px;
+            font-weight: bold;
+            color: #000;
+        }
+
+        /* Responsive: màn hình nhỏ → 2 món / hàng */
+        @media (max-width: 900px) {
+            .item {
+                flex: 1 1 calc(50% - 20px);
+            }
+        }
+
+        /* Mobile: 1 món / hàng */
+        @media (max-width: 500px) {
+            .item {
+                flex: 1 1 100%;
+            }
+        }
